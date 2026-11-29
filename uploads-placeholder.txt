@@ -1,0 +1,1 @@
+Uploaded product images are served from the persistent data directory.
